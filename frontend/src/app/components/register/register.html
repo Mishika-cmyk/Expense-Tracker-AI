@@ -1,0 +1,131 @@
+<div class="container mt-5">
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-6">
+
+      <div class="card shadow">
+
+        <div class="card-body">
+
+          <h2 class="text-center mb-4">
+            Create Account
+          </h2>
+
+
+          <!-- Registration error from backend -->
+          @if (registerError) {
+            <div class="alert alert-danger">
+              {{ registerError }}
+            </div>
+          }
+
+
+          <form (ngSubmit)="register()">
+
+            <!-- Name -->
+            <div class="mb-3">
+
+              <label class="form-label">
+                Name
+              </label>
+
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Enter your name"
+                name="name"
+                [(ngModel)]="name"
+              >
+
+              @if (nameError) {
+                <div class="text-danger mt-1">
+                  {{ nameError }}
+                </div>
+              }
+
+            </div>
+
+
+            <!-- Email -->
+            <div class="mb-3">
+
+              <label class="form-label">
+                Email
+              </label>
+
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter your email"
+                name="email"
+                [(ngModel)]="email"
+              >
+
+              @if (emailError) {
+                <div class="text-danger mt-1">
+                  {{ emailError }}
+                </div>
+              }
+
+            </div>
+
+
+            <!-- Password -->
+            <div class="mb-3">
+
+              <label class="form-label">
+                Password
+              </label>
+
+              <input
+                type="password"
+                class="form-control"
+                placeholder="Create a password"
+                name="password"
+                [(ngModel)]="password"
+              >
+
+              @if (passwordError) {
+                <div class="text-danger mt-1">
+                  {{ passwordError }}
+                </div>
+              }
+
+            </div>
+
+
+            <!-- Register button -->
+            <button
+              type="submit"
+              class="btn btn-primary w-100">
+              Register
+            </button>
+
+          </form>
+
+
+          <!-- Login link -->
+          <div class="text-center mt-3">
+
+            <span>
+              Already have an account?
+            </span>
+
+            <a
+              routerLink="/login"
+              class="ms-1">
+              Login
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,85 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: #f4f7fb;
+}
+
+.card-body {
+  max-width: 650px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 35px;
+  border: 1px solid #e2e7ef;
+  border-top: 4px solid #4169a1;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(31, 41, 55, 0.08);
+}
+
+h2 {
+  color: #253858;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.form-label {
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.form-control,
+.form-select {
+  min-height: 45px;
+  border-radius: 8px;
+  border: 1px solid #d9e0e8;
+  background: #fbfcfe;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-control:hover,
+.form-select:hover {
+  border-color: #b9c6d8;
+  background: #ffffff;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #4c75b9;
+  background: #ffffff;
+  box-shadow: 0 0 0 0.15rem rgba(76, 117, 185, 0.12);
+}
+
+.form-control::placeholder {
+  color: #9aa4b2;
+}
+
+textarea.form-control {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.btn-primary {
+  min-height: 45px;
+  border-radius: 8px;
+  background: #4169a1;
+  border: none;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #35598d;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(65, 105, 161, 0.2);
+}
+
+@media (max-width: 576px) {
+  :host {
+    padding: 30px 15px;
+  }
+
+  .card-body {
+    padding: 25px 20px;
+  }
+}

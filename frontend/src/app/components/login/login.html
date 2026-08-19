@@ -1,0 +1,109 @@
+<div class="container mt-5">
+
+  <div class="page-header">
+    <h1>Welcome</h1>
+  </div>
+
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-5">
+
+      <div class="card shadow">
+
+        <div class="card-body">
+
+          <h2 class="text-center mb-4">
+            Login
+          </h2>
+
+
+          <!-- Login error from backend -->
+          @if (loginError) {
+            <div class="alert alert-danger">
+              {{ loginError }}
+            </div>
+          }
+
+
+          <!-- Email -->
+          <div class="mb-3">
+
+            <label class="form-label">
+              Email
+            </label>
+
+            <input
+              type="email"
+              class="form-control"
+              placeholder="Enter your email"
+              name="email"
+              [(ngModel)]="email"
+            >
+
+            @if (emailError) {
+              <div class="text-danger mt-1">
+                {{ emailError }}
+              </div>
+            }
+
+          </div>
+
+
+          <!-- Password -->
+          <div class="mb-3">
+
+            <label class="form-label">
+              Password
+            </label>
+
+            <input
+              type="password"
+              class="form-control"
+              placeholder="Enter your password"
+              name="password"
+              [(ngModel)]="password"
+            >
+
+            @if (passwordError) {
+              <div class="text-danger mt-1">
+                {{ passwordError }}
+              </div>
+            }
+
+          </div>
+
+
+          <!-- Login button -->
+          <button
+            type="button"
+            class="btn btn-primary w-100"
+            (click)="login()">
+            Login
+          </button>
+
+
+          <!-- Register -->
+          <div class="text-center mt-3">
+
+            <span>
+              Don't have an account?
+            </span>
+
+            <a
+              routerLink="/register"
+              class="ms-1">
+              Register
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
